@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE FOOL — Linux Enthusiast, IT Student &amp; Open-Source Explorer</title>
+  <meta name="description" content="Portfolio of THE FOOL — an Information Technology student from Delhi, India exploring Arch Linux, BSPWM, open-source technologies, and minimalist software craft.">
+  <meta name="theme-color" content="#07080a">
+  <meta property="og:title" content="THE FOOL — Portfolio">
+  <meta property="og:description" content="Linux Enthusiast | IT Student | Open-Source Explorer. Exploring technology, understanding systems, and building beyond the ordinary.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://demon24-7.github.io/Alex-web/">
+  <meta property="og:image" content="https://demon24-7.github.io/Alex-web/assets/hero-wave.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="THE FOOL — Portfolio">
+  <meta name="twitter:description" content="Linux Enthusiast | IT Student | Open-Source Explorer.">
+  <meta name="twitter:image" content="https://demon24-7.github.io/Alex-web/assets/hero-wave.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2307080a'/%3E%3Crect x='2' y='2' width='60' height='60' rx='16' fill='none' stroke='%23d4dce4' stroke-opacity='0.35' stroke-width='2'/%3E%3Cpath d='M20 22h24M32 22v22' stroke='%23f2f5f7' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient optical refraction backdrop (strictly obsidian & ice silver) -->
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="caustic caustic-one"></div>
+    <div class="caustic caustic-two"></div>
+    <div class="caustic caustic-three"></div>
+    <div class="grain-overlay"></div>
+  </div>
+
+  <!-- Floating liquid-glass navigation dock -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-dock liquid-glass" aria-label="Primary navigation">
+      <a href="#top" class="nav-brand" id="nav-brand-link" aria-label="THE FOOL home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>THE FOOL</span>
+      </a>
+
+      <div class="nav-links" id="nav-links" role="list">
+        <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+        <a href="#about" class="nav-link" id="nav-about">About</a>
+        <a href="#projects" class="nav-link" id="nav-projects">Projects</a>
+        <a href="#skills" class="nav-link" id="nav-skills">Skills</a>
+        <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+      </div>
+
+      <a href="#contact" class="nav-cta" id="nav-cta-btn">Say hello</a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <div class="mobile-menu liquid-glass" id="mobile-menu" hidden>
+      <a href="#about" class="mobile-link" id="mobile-about">About</a>
+      <a href="#projects" class="mobile-link" id="mobile-projects">Projects</a>
+      <a href="#skills" class="mobile-link" id="mobile-skills">Skills</a>
+      <a href="#contact" class="mobile-link" id="mobile-contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/hero-wave.jpg"
+          alt=""
+          class="hero-image"
+          width="1408"
+          height="768"
+          fetchpriority="high"
+        >
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Delhi, India &nbsp;/&nbsp; Open Source &amp; Systems</p>
+          <h1 class="hero-title reveal">THE FOOL</h1>
+          <p class="hero-tagline reveal">Linux Enthusiast &nbsp;·&nbsp; IT Student &nbsp;·&nbsp; Open-Source Explorer</p>
+          <p class="hero-intro reveal">
+            Exploring technology, understanding systems, and building beyond the ordinary.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#contact" class="btn btn-primary" id="hero-contact-btn">
+              <span>Get in Touch</span>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8h9m0 0L8.5 4m4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-glass liquid-glass" id="hero-projects-btn">
+              <span>Explore Projects</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-meta liquid-glass reveal" aria-label="Quick overview">
+          <div class="meta-item">
+            <span class="meta-label">Location</span>
+            <span class="meta-value">Delhi, India</span>
+          </div>
+          <div class="meta-divider" aria-hidden="true"></div>
+          <div class="meta-item">
+            <span class="meta-label">Focus</span>
+            <span class="meta-value">Arch Linux · BSPWM · Web</span>
+          </div>
+          <div class="meta-divider" aria-hidden="true"></div>
+          <div class="meta-item">
+            <span class="meta-label">Availability</span>
+            <span class="meta-value">Internships, freelance &amp; collabs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-index">01 / About</p>
+          <h2 class="section-title" id="about-heading">
+            Understanding how systems work, from kernel to interface.
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <aside class="about-profile liquid-glass reveal" aria-label="Profile snapshot">
+            <div class="spec-row">
+              <span class="spec-key">Identity</span>
+              <span class="spec-val">THE FOOL</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Discipline</span>
+              <span class="spec-val">Information Technology</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Environment</span>
+              <span class="spec-val">Arch Linux / BSPWM / X11</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Local Time</span>
+              <span class="spec-val mono" id="local-time" aria-live="off">--:-- IST</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Status</span>
+              <span class="spec-val">Open to opportunities</span>
+            </div>
+            <div class="spec-note">
+              <p>Internships, freelance opportunities, collaborations, and learning-oriented projects.</p>
+            </div>
+          </aside>
+
+          <div class="about-body reveal">
+            <p>
+              I am an Information Technology student with a strong interest in Linux,
+              open-source technologies, and software development. I enjoy exploring
+              different Linux distributions, customizing desktop environments,
+              experimenting with window managers, and understanding how operating
+              systems work behind the scenes.
+            </p>
+            <p>
+              My current interests include Arch Linux, BSPWM, terminal-based
+              applications, system customization, and development tools. I believe
+              in learning through practical experimentation, problem-solving, and
+              continuously expanding my technical knowledge.
+            </p>
+            <p>
+              I am always interested in discovering new technologies, contributing
+              to meaningful projects, and connecting with people who share similar
+              interests.
+            </p>
+
+            <div class="about-footer">
+              <a href="https://github.com/demon24-7" class="inline-link" id="about-github-link" target="_blank" rel="noopener noreferrer">
+                <span>View GitHub profile</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M5 11 11 5m0 0H6m5 0v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <p class="section-index">02 / Projects</p>
+            <h2 class="section-title" id="projects-heading">Selected Work</h2>
+          </div>
+          <p class="section-subtitle">Select any project to inspect details and tools.</p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Cards hydrated from SITE_CONFIG in script.js (fallback markup below) -->
+          <article class="project-card liquid-glass reveal" data-project-id="arch-bspwm" tabindex="0" role="button" aria-label="Inspect Arch Linux and BSPWM Desktop">
+            <div class="project-media">
+              <img src="assets/project-bspwm.jpg" alt="Minimal dark monitor depicting tiled frosted glass window panes" loading="lazy" width="1200" height="896">
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-num mono">01</span>
+                <span class="project-category">Desktop Environment</span>
+              </div>
+              <h3 class="project-title">Arch Linux &amp; BSPWM Desktop</h3>
+              <p class="project-desc">
+                A customized Arch Linux desktop environment featuring BSPWM, Polybar, Rofi, Picom, and a personalized terminal setup.
+              </p>
+              <div class="project-meta-row">
+                <span class="project-tags">Arch Linux · BSPWM · Polybar · Rofi · Picom</span>
+                <span class="project-open" aria-hidden="true">Details &rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card liquid-glass reveal" data-project-id="zero-linux" tabindex="0" role="button" aria-label="Inspect ZERO Personal Linux Environment">
+            <div class="project-media">
+              <img src="assets/project-zero.jpg" alt="Smoked glass prisms beside brushed dark anodized titanium" loading="lazy" width="1200" height="896">
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-num mono">02</span>
+                <span class="project-category">System Setup</span>
+              </div>
+              <h3 class="project-title">ZERO – Personal Linux Environment</h3>
+              <p class="project-desc">
+                A personalized Linux installation focused on performance, minimalism, workflow customization, and open-source tools.
+              </p>
+              <div class="project-meta-row">
+                <span class="project-tags">Linux · Minimalism · Open Source</span>
+                <span class="project-open" aria-hidden="true">Details &rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card liquid-glass reveal" data-project-id="alex-web" tabindex="0" role="button" aria-label="Inspect Alex-web repository">
+            <div class="project-media">
+              <img src="assets/project-alex-web.jpg" alt="Layered translucent smoked frosted glass slabs over brushed titanium" loading="lazy" width="1200" height="896">
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-num mono">03</span>
+                <span class="project-category">Web Development</span>
+              </div>
+              <h3 class="project-title">Alex-web</h3>
+              <p class="project-desc">
+                Personal web development project hosted on GitHub, crafted with minimal obsidian aesthetics and liquid-glass design.
+              </p>
+              <div class="project-meta-row">
+                <span class="project-tags">HTML · CSS · JavaScript · GitHub</span>
+                <span class="project-open" aria-hidden="true">Details &rarr;</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-index">03 / Capabilities</p>
+          <h2 class="section-title" id="skills-heading">Technical Skills &amp; Tools</h2>
+        </div>
+
+        <div class="skills-sheet liquid-glass reveal">
+          <div class="skills-group">
+            <h3 class="skills-group-title">Systems &amp; Environments</h3>
+            <ul class="skills-list">
+              <li>Linux &amp; Arch Linux</li>
+              <li>BSPWM and X11</li>
+              <li>Linux system configuration</li>
+            </ul>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Desktop &amp; Workflow</h3>
+            <ul class="skills-list">
+              <li>Shell and command-line tools</li>
+              <li>Rofi, Polybar, and Picom</li>
+              <li>Troubleshooting and system customization</li>
+            </ul>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Development &amp; Community</h3>
+            <ul class="skills-list">
+              <li>Git and GitHub</li>
+              <li>Open-source technologies</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & SOCIALS SECTION -->
+    <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-index">04 / Contact</p>
+          <h2 class="section-title" id="contact-heading">
+            Let's talk systems, ideas, or collaborations.
+          </h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-lead">
+              Open to internships, collaborations, and freelance opportunities — or just a good conversation about Linux and open source.
+            </p>
+
+            <div class="contact-channels">
+              <div class="channel-row">
+                <div class="channel-copy">
+                  <span class="channel-label">Direct Email</span>
+                  <a href="mailto:silent.blossom34099@gmail.com" class="channel-value" id="email-direct-link">silent.blossom34099@gmail.com</a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn liquid-glass"
+                  id="copy-email-btn"
+                  aria-label="Copy email address"
+                >
+                  <svg class="icon-copy" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <rect x="5.5" y="5.5" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.35"/>
+                    <path d="M10.5 5.5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  </svg>
+                  <svg class="icon-check" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="m3.5 8.5 3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span id="copy-email-label">Copy</span>
+                </button>
+              </div>
+
+              <div class="channel-row">
+                <div class="channel-copy">
+                  <span class="channel-label">Location</span>
+                  <span class="channel-value">Delhi, India</span>
+                </div>
+              </div>
+
+              <div class="channel-row">
+                <div class="channel-copy">
+                  <span class="channel-label">Availability</span>
+                  <span class="channel-value">Internships, freelance &amp; collabs</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="socials-block">
+              <span class="channel-label">Social Profiles</span>
+              <div class="socials-list" id="socials-list">
+                <a
+                  href="https://github.com/demon24-7"
+                  class="social-link liquid-glass"
+                  id="social-github"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+                  </svg>
+                  <span>GitHub</span>
+                  <span class="social-handle">demon24-7</span>
+                </a>
+                <!-- Additional social profiles can be added via SITE_CONFIG.socials in script.js -->
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form liquid-glass reveal" id="contact-form" novalidate aria-label="Send an email">
+            <div class="form-row-two">
+              <div class="form-field">
+                <label for="contact-name">Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Your name"
+                  autocomplete="name"
+                  required
+                >
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                >
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-subject">Subject</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                placeholder="Collaboration, internship, or quick question"
+                required
+              >
+              <span class="field-error" id="error-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="Tell me a little about what you're building or looking for..."
+                required
+              ></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-submit" id="contact-submit-btn">
+                <span>Send via Email App</span>
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 4.5 8 8.5l5.5-4m-11 0v7a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-7a1 1 0 0 0-1-1h-9a1 1 0 0 0-1 1Z" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <p class="form-hint">Opens your default mail app addressed to <span class="mono">silent.blossom34099@gmail.com</span>.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">&copy; <span id="footer-year">2026</span> THE FOOL</p>
+      <p class="footer-meta">Delhi, India &nbsp;·&nbsp; Open Source &amp; Linux</p>
+      <div class="footer-links">
+        <a href="https://github.com/demon24-7" target="_blank" rel="noopener noreferrer" id="footer-github">GitHub</a>
+        <a href="#top" id="footer-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Liquid-glass project detail modal -->
+  <div class="modal-backdrop" id="project-modal" hidden aria-hidden="true">
+    <div
+      class="modal-panel liquid-glass"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-describedby="modal-description"
+    >
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close project details">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="" width="1200" height="896">
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span class="mono" id="modal-index">01</span>
+          <span id="modal-category">Category</span>
+        </div>
+        <h3 class="modal-title" id="modal-title">Project Title</h3>
+        <p class="modal-description" id="modal-description"></p>
+
+        <ul class="modal-highlights" id="modal-highlights"></ul>
+
+        <div class="modal-tools" id="modal-tools"></div>
+
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quiet toast notification -->
+  <div class="toast liquid-glass" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
